@@ -50,7 +50,7 @@ _10 of 12 columns are shown_
 - **Apptainer**: [https://models-sif.s3.eu-north-1.amazonaws.com/eos5smc_v1.sif](https://models-sif.s3.eu-north-1.amazonaws.com/eos5smc_v1.sif)
 
 ### Resource Consumption
-- **Model Size (Mb):** `1310`
+- **Model Size (Mb):** `1313`
 - **Environment Size (Mb):** `2404`
 - **Image Size (Mb):** `3685.96`
 
