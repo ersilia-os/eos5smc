@@ -29,16 +29,16 @@ Last packaged on 2026-11-03.
 Below are the **Output Columns** of the model:
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| nr_ar | float | high | Probability of inhibition of the Tox21 target nr_ar |
-| nr_ar_lbd | float | high | Probability of inhibition of the Tox21 target nr_ar_lbd |
-| nr_ahr | float | high | Probability of inhibition of the Tox21 target nr_ahr |
-| nr_aromatase | float | high | Probability of inhibition of the Tox21 target nr_aromatase |
-| nr_er | float | high | Probability of inhibition of the Tox21 target nr_er |
-| nr_er_lbd | float | high | Probability of inhibition of the Tox21 target nr_er_lbd |
-| nr_ppar_gamma | float | high | Probability of inhibition of the Tox21 target nr_ppar_gamma |
-| sr_are | float | high | Probability of inhibition of the Tox21 target sr_are |
-| sr_atad5 | float | high | Probability of inhibition of the Tox21 target sr_atad5 |
-| sr_hse | float | high | Probability of inhibition of the Tox21 target sr_hse |
+| nr_ar | float | high | Probability of activity in the Tox21 nr_ar assay (androgen receptor (full length) agonism) |
+| nr_ar_lbd | float | high | Probability of activity in the Tox21 nr_ar_lbd assay (androgen receptor ligand-binding domain agonism) |
+| nr_ahr | float | high | Probability of activity in the Tox21 nr_ahr assay (aryl hydrocarbon receptor activation) |
+| nr_aromatase | float | high | Probability of activity in the Tox21 nr_aromatase assay (aromatase inhibition) |
+| nr_er | float | high | Probability of activity in the Tox21 nr_er assay (estrogen receptor alpha (full length) agonism) |
+| nr_er_lbd | float | high | Probability of activity in the Tox21 nr_er_lbd assay (estrogen receptor alpha ligand-binding domain agonism) |
+| nr_ppar_gamma | float | high | Probability of activity in the Tox21 nr_ppar_gamma assay (PPAR-gamma agonism) |
+| sr_are | float | high | Probability of activity in the Tox21 sr_are assay (antioxidant response element (oxidative stress) activation) |
+| sr_atad5 | float | high | Probability of activity in the Tox21 sr_atad5 assay (ATAD5 genotoxicity response activation) |
+| sr_hse | float | high | Probability of activity in the Tox21 sr_hse assay (heat shock factor response element activation) |
 
 _10 of 12 columns are shown_
 ### Source and Deployment
